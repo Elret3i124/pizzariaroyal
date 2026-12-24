@@ -1,6 +1,6 @@
 # Pizzaria Royal · Djerba
 
-[Open the menu](https://elret3i124.github.io/pizzariaroyal/)
+[Open the menu](https://pizzariaroyal.vercel.app/)
 
 A French, Arabic and English menu with ingredient search and table-specific links. French is available even when JavaScript is disabled. The site serves static files, including its own fonts and images.
 
@@ -38,13 +38,13 @@ To check the public site, set `SITE_URL` to its full URL and run `npm run test:b
 
 ## Vercel
 
-[Import this repository into Vercel](https://vercel.com/new) or connect it to an existing Vercel project. Use the repository root and the `main` production branch. [vercel.json](vercel.json) builds the menu with `npm run build` and publishes `dist/`. No environment variables are required.
+The [production site](https://pizzariaroyal.vercel.app/) is linked to the `main` branch through the Vercel GitHub integration. Each push deploys automatically. [GitHub Pages](https://elret3i124.github.io/pizzariaroyal/) stays available as a second URL. [vercel.json](vercel.json) builds the menu with `npm run build` and publishes `dist/`. No environment variables are required.
 
 ## Customer links
 
-- [Table 7](https://elret3i124.github.io/pizzariaroyal/?table=7) displays a table number. It does not send messages or orders.
-- [Arabic](https://elret3i124.github.io/pizzariaroyal/?lang=ar) uses right-to-left layout. The same parameter accepts `fr` and `en`. The browser remembers the selected language.
-- [English at table 7](https://elret3i124.github.io/pizzariaroyal/?table=7&lang=en) combines both parameters.
+- [Table 7](https://pizzariaroyal.vercel.app/?table=7) displays a table number. It does not send messages or orders.
+- [Arabic](https://pizzariaroyal.vercel.app/?lang=ar) uses right-to-left layout. The same parameter accepts `fr` and `en`. The browser remembers the selected language.
+- [English at table 7](https://pizzariaroyal.vercel.app/?table=7&lang=en) combines both parameters.
 
 ## Assets
 
