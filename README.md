@@ -36,6 +36,10 @@ The build creates a self-contained site in `dist/`. The [Pages workflow](.github
 
 To check the public site, set `SITE_URL` to its full URL and run `npm run test:browser`.
 
+## Vercel
+
+[Import this repository into Vercel](https://vercel.com/new) or connect it to an existing Vercel project. Use the repository root and the `main` production branch. [vercel.json](vercel.json) builds the menu with `npm run build` and publishes `dist/`. No environment variables are required.
+
 ## Customer links
 
 - [Table 7](https://elret3i124.github.io/pizzariaroyal/?table=7) displays a table number. It does not send messages or orders.
