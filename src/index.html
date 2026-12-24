@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pizzaria Royal - Menu de pizzas, sandwiches, libanais, plats et boissons">
+<meta name="theme-color" content="#2b201b">
+<title>Pizzaria Royal · Djerba</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/yellowtail.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="menu.css">
+<noscript><style>#search, nav button { display:none }</style></noscript>
+<script defer src="menu.js"></script>
+</head>
+<body>
+<header>
+  <div class="bar wrap">
+    <a class="review" href="https://search.google.com/local/writereview?placeid=ChIJQU_8cpq-qhMRthGpeCUG__Q" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.4 7 .9-5.1 5 .9 7-5.8-3.2-5.8 3.2.9-7L2 9.3l7-.9Z"/></svg>
+      <span>Donner votre avis</span>
+    </a>
+    <span id="table" hidden></span>
+    <div class="language" hidden>
+      <button id="language" type="button" aria-expanded="false" aria-controls="language-options">
+        <span>Français</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+      </button>
+      <div id="language-options" role="group" hidden>
+        <button type="button" lang="fr">Français</button>
+        <button type="button" lang="ar">العربية</button>
+        <button type="button" lang="en">English</button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="masthead">
+  <div class="hero wrap">
+    <svg class="crest" viewBox="0 0 80 100" aria-hidden="true">
+      <g transform="rotate(-7 40 50)" stroke-linejoin="round">
+        <circle cx="40" cy="47" r="32" fill="#49291f" stroke="#fff1ce" stroke-width="2"/>
+        <circle cx="40" cy="47" r="29" stroke="#dc9e56"/>
+        <g stroke="#fff8e4" stroke-width="1.65">
+          <path d="M30 41Q16 27 32 28Q36 22 40 26Q44 22 48 28Q64 27 50 41Z M32 28Q28 32 35 41 M48 28Q52 32 45 41 M40 26V41 M31 44H49 M40 24V18 M38 20H42"/>
+        </g>
+        <path d="M-6 55H86L80 62 86 69H-6L0 62Z" fill="#ad321f" stroke="#ffdeb0"/>
+        <path d="M5 46Q40 41 75 46V69Q40 64 5 69Z" fill="#282322" stroke="#eeb676"/>
+        <text x="40" y="62" text-anchor="middle" fill="#fffaf0" stroke="none" font-family="Arial, sans-serif" font-weight="1000" font-size="17" font-style="italic">ROYAL</text>
+      </g>
+    </svg>
+    <div><h1 lang="fr" dir="ltr">Pizzaria <i>Royal</i></h1></div>
+    <img class="arch" src="images/hero.jpg" alt="">
+  </div>
+</div>
+<main class="wrap">
+<nav aria-label="Catégories">
+  <h2>Explorer la carte</h2>
+  <div class="links">
+    <!-- links -->
+  </div>
+  <button aria-label="Rechercher" aria-controls="search" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+</nav>
+<div class="menu">
+  <input id="search" type="search" placeholder="Rechercher un plat, un ingrédient…" aria-label="Rechercher dans la carte">
+  <p id="empty" role="status" hidden>Aucun résultat. Essayez un autre ingrédient.</p>
+
+<!-- menu -->
+</div>
+</main>
+<footer>Pizzaria Royal · Djerba <a href="#">Retour en haut ↑</a></footer>
+</body>
+</html>

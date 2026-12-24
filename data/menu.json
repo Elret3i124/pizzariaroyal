@@ -1,0 +1,657 @@
+[
+  {
+    "id": "pizzas",
+    "image": "pizzas.jpg",
+    "title": {
+      "fr": "Pizzas",
+      "ar": "بيتزا",
+      "en": "Pizzas"
+    },
+    "sizes": [
+      {
+        "fr": "Mini",
+        "ar": "صغيرة",
+        "en": "Mini"
+      },
+      {
+        "fr": "Moyenne",
+        "ar": "متوسطة",
+        "en": "Medium"
+      }
+    ],
+    "items": [
+      {
+        "name": {
+          "fr": "Margherita",
+          "ar": "مارغريتا",
+          "en": "Margherita"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, origan, olives",
+          "ar": "صلصة طماطم، جبن، زعتر، زيتون",
+          "en": "Tomato sauce, cheese, oregano, olives"
+        },
+        "prices": [
+          6.5,
+          11
+        ]
+      },
+      {
+        "name": {
+          "fr": "Thon",
+          "ar": "تن",
+          "en": "Tuna"
+        },
+        "description": {
+          "fr": "Sauce tomate, thon, fromage, olives, poivron, oignon, origan, œuf",
+          "ar": "صلصة طماطم، تن، جبن، زيتون، فلفل، بصل، زعتر، عظم",
+          "en": "Tomato sauce, tuna, cheese, olives, bell pepper, onion, oregano, egg"
+        },
+        "prices": [
+          7,
+          13
+        ]
+      },
+      {
+        "name": {
+          "fr": "Orientale",
+          "ar": "شرقية",
+          "en": "Oriental"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, merguez, poivron, oignon, origan",
+          "ar": "صلصة طماطم، جبن، مرقاز، فلفل، بصل، زعتر",
+          "en": "Tomato sauce, cheese, merguez, bell pepper, onion, oregano"
+        },
+        "prices": [
+          8.5,
+          14
+        ]
+      },
+      {
+        "name": {
+          "fr": "Calzone",
+          "ar": "كالزوني",
+          "en": "Calzone"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, olives, oignon, salami, origan",
+          "ar": "صلصة طماطم، جبن، زيتون، بصل، سلامي، زعتر",
+          "en": "Tomato sauce, cheese, olives, onion, salami, oregano"
+        },
+        "prices": [
+          7,
+          13
+        ]
+      },
+      {
+        "name": {
+          "fr": "Regina",
+          "ar": "ريجينا",
+          "en": "Regina"
+        },
+        "description": {
+          "fr": "Sauce tomate, thon, salami, fromage, olives, origan",
+          "ar": "صلصة طماطم، تن، سلامي، جبن، زيتون، زعتر",
+          "en": "Tomato sauce, tuna, salami, cheese, olives, oregano"
+        },
+        "prices": [
+          7.5,
+          14
+        ]
+      },
+      {
+        "name": {
+          "fr": "4 saisons",
+          "ar": "أربعة فصول",
+          "en": "Four Seasons"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, champignons, olives, poivron, oignon, œuf, thon",
+          "ar": "صلصة طماطم، جبن، فطر، زيتون، فلفل، بصل، عظم، تن",
+          "en": "Tomato sauce, cheese, mushrooms, olives, bell pepper, onion, egg, tuna"
+        },
+        "prices": [
+          8.5,
+          15
+        ]
+      },
+      {
+        "name": {
+          "fr": "Viande Hachée",
+          "ar": "لحم مفروم",
+          "en": "Minced Meat"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, olives, viande hachée, oignon, origan, poivron",
+          "ar": "صلصة طماطم، جبن، زيتون، لحم مفروم، بصل، زعتر، فلفل",
+          "en": "Tomato sauce, cheese, olives, minced meat, onion, oregano, bell pepper"
+        },
+        "prices": [
+          11,
+          23
+        ]
+      },
+      {
+        "name": {
+          "fr": "Royal",
+          "ar": "رويال",
+          "en": "Royal"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, salami, merguez, oignon, poivron, champignon, œuf, olives, origan",
+          "ar": "صلصة طماطم، جبن، سلامي، مرقاز، بصل، فلفل، فطر، عظم، زيتون، زعتر",
+          "en": "Tomato sauce, cheese, salami, merguez, onion, bell pepper, mushrooms, egg, olives, oregano"
+        },
+        "prices": [
+          9,
+          17
+        ]
+      },
+      {
+        "name": {
+          "fr": "Escalope",
+          "ar": "إسكالوب",
+          "en": "Escalope"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, escalope, merguez, oignon, poivron, champignon, œuf, olives, origan",
+          "ar": "صلصة طماطم، جبن، إسكالوب، مرقاز، بصل، فلفل، فطر، عظم، زيتون، زعتر",
+          "en": "Tomato sauce, cheese, escalope, merguez, onion, bell pepper, mushrooms, egg, olives, oregano"
+        },
+        "prices": [
+          9,
+          17
+        ]
+      },
+      {
+        "name": {
+          "fr": "4 fromages",
+          "ar": "أربعة أجبان",
+          "en": "Four Cheeses"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, 4 fromages, olives",
+          "ar": "صلصة طماطم، جبن، أربعة أجبان، زيتون",
+          "en": "Tomato sauce, cheese, four cheeses, olives"
+        },
+        "prices": [
+          8.5,
+          16
+        ]
+      },
+      {
+        "name": {
+          "fr": "Fruits de mer",
+          "ar": "ثمار البحر",
+          "en": "Seafood"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, fruits de mer, origan, olives",
+          "ar": "صلصة طماطم، جبن، ثمار البحر، زعتر، زيتون",
+          "en": "Tomato sauce, cheese, seafood, oregano, olives"
+        },
+        "prices": [
+          11,
+          23
+        ]
+      },
+      {
+        "name": {
+          "fr": "Galette Thon",
+          "ar": "غالات بالتن",
+          "en": "Tuna Galette"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, origan, poivron, thon, oignon",
+          "ar": "صلصة طماطم، جبن، زعتر، فلفل، تن، بصل",
+          "en": "Tomato sauce, cheese, oregano, bell pepper, tuna, onion"
+        },
+        "prices": [
+          7.5,
+          13.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Galette Escalope",
+          "ar": "غالات بالإسكالوب",
+          "en": "Escalope Galette"
+        },
+        "description": {
+          "fr": "Sauce tomate, fromage, origan, poivron, escalope, oignon",
+          "ar": "صلصة طماطم، جبن، زعتر، فلفل، إسكالوب، بصل",
+          "en": "Tomato sauce, cheese, oregano, bell pepper, escalope, onion"
+        },
+        "prices": [
+          9,
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sandwiches",
+    "image": "sandwiches.jpg",
+    "title": {
+      "fr": "Sandwiches Tabouna",
+      "ar": "سندويتشات طابونة",
+      "en": "Tabouna Sandwiches"
+    },
+    "shortTitle": {
+      "fr": "Sandwiches",
+      "ar": "سندويتشات",
+      "en": "Sandwiches"
+    },
+    "items": [
+      {
+        "name": {
+          "fr": "Sandwich Oeuf",
+          "ar": "سندويتش عظم",
+          "en": "Egg Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade, salade mechouia, frites, olives",
+          "ar": "هريسة، سلطة، سلطة مشوية، بطاطا مقلية، زيتون",
+          "en": "Harissa, salad, grilled salad, fries, olives"
+        },
+        "prices": [
+          4
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Thon",
+          "ar": "سندويتش تن",
+          "en": "Tuna Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, thon, frites, olives",
+          "ar": "هريسة، سلطة مشوية، تن، بطاطا مقلية، زيتون",
+          "en": "Harissa, grilled salad, tuna, fries, olives"
+        },
+        "prices": [
+          6
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Salami",
+          "ar": "سندويتش سلامي",
+          "en": "Salami Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade, salade mechouia, salami, frites, olives",
+          "ar": "هريسة، سلطة، سلطة مشوية، سلامي، بطاطا مقلية، زيتون",
+          "en": "Harissa, salad, grilled salad, salami, fries, olives"
+        },
+        "prices": [
+          4.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Thon + Oeuf",
+          "ar": "سندويتش تن وعظم",
+          "en": "Tuna & Egg Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, thon, frites, olives, oeuf",
+          "ar": "هريسة، سلطة مشوية، تن، بطاطا مقلية، زيتون، عظم",
+          "en": "Harissa, grilled salad, tuna, fries, olives, egg"
+        },
+        "prices": [
+          6.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Salami + Oeuf",
+          "ar": "سندويتش سلامي وعظم",
+          "en": "Salami & Egg Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, salami, frites, olives, oeuf",
+          "ar": "هريسة، سلطة مشوية، سلامي، بطاطا مقلية، زيتون، عظم",
+          "en": "Harissa, grilled salad, salami, fries, olives, egg"
+        },
+        "prices": [
+          5.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Thon + Salami",
+          "ar": "سندويتش تن وسلامي",
+          "en": "Tuna & Salami Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, thon, salami, frites, olives",
+          "ar": "هريسة، سلطة مشوية، تن، سلامي، بطاطا مقلية، زيتون",
+          "en": "Harissa, grilled salad, tuna, salami, fries, olives"
+        },
+        "prices": [
+          6.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Merguez",
+          "ar": "سندويتش مرقاز",
+          "en": "Merguez Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, merguez, frites, olives, oeuf",
+          "ar": "هريسة، سلطة مشوية، مرقاز، بطاطا مقلية، زيتون، عظم",
+          "en": "Harissa, grilled salad, merguez, fries, olives, egg"
+        },
+        "prices": [
+          7
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Escalope",
+          "ar": "سندويتش إسكالوب",
+          "en": "Escalope Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, escalope, frites, olives, oeuf",
+          "ar": "هريسة، سلطة مشوية، إسكالوب، بطاطا مقلية، زيتون، عظم",
+          "en": "Harissa, grilled salad, escalope, fries, olives, egg"
+        },
+        "prices": [
+          7
+        ]
+      },
+      {
+        "name": {
+          "fr": "Sandwich Chawarma",
+          "ar": "سندويتش شاورما",
+          "en": "Shawarma Sandwich"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, chawarma, frites, olives, oeuf",
+          "ar": "هريسة، سلطة مشوية، شاورما، بطاطا مقلية، زيتون، عظم",
+          "en": "Harissa, grilled salad, shawarma, fries, olives, egg"
+        },
+        "prices": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "libanais",
+    "image": "libanais.png",
+    "title": {
+      "fr": "Libanais",
+      "ar": "لبناني",
+      "en": "Wraps"
+    },
+    "items": [
+      {
+        "name": {
+          "fr": "Libanais Escalope",
+          "ar": "لبناني إسكالوب",
+          "en": "Escalope Wrap"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, escalope, fromage, frites",
+          "ar": "هريسة، سلطة مشوية، إسكالوب، جبن، بطاطا مقلية",
+          "en": "Harissa, grilled salad, escalope, cheese, fries"
+        },
+        "prices": [
+          8
+        ]
+      },
+      {
+        "name": {
+          "fr": "Makloub",
+          "ar": "مقلوب",
+          "en": "Makloub"
+        },
+        "description": {
+          "fr": "Double fromage, harissa, salade mechouia, escalope, frites",
+          "ar": "جبن مضاعف، هريسة، سلطة مشوية، إسكالوب، بطاطا مقلية",
+          "en": "Double cheese, harissa, grilled salad, escalope, fries"
+        },
+        "prices": [
+          8.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Baguette Farcie",
+          "ar": "باقات محشية",
+          "en": "Stuffed Baguette"
+        },
+        "description": {
+          "fr": "Double fromage, harissa, salade mechouia, escalope, frites",
+          "ar": "جبن مضاعف، هريسة، سلطة مشوية، إسكالوب، بطاطا مقلية",
+          "en": "Double cheese, harissa, grilled salad, escalope, fries"
+        },
+        "prices": [
+          14
+        ]
+      },
+      {
+        "name": {
+          "fr": "Mini Baguette Farcie",
+          "ar": "باقات محشية صغيرة",
+          "en": "Mini Stuffed Baguette"
+        },
+        "description": {
+          "fr": "Double fromage, harissa, salade mechouia, escalope, frites",
+          "ar": "جبن مضاعف، هريسة، سلطة مشوية، إسكالوب، بطاطا مقلية",
+          "en": "Double cheese, harissa, grilled salad, escalope, fries"
+        },
+        "prices": [
+          8
+        ]
+      },
+      {
+        "name": {
+          "fr": "CHICKEN CHICKA",
+          "ar": "تشيكن تشيكا",
+          "en": "Chicken Chicka"
+        },
+        "prices": [
+          8
+        ]
+      },
+      {
+        "name": {
+          "fr": "TACOS",
+          "ar": "تاكوس",
+          "en": "Tacos"
+        },
+        "prices": [
+          8
+        ]
+      },
+      {
+        "name": {
+          "fr": "CHEESE NAAN",
+          "ar": "نان بالجبن",
+          "en": "Cheese Naan"
+        },
+        "prices": [
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plats",
+    "image": "plats.jpg",
+    "title": {
+      "fr": "Plats",
+      "ar": "أطباق",
+      "en": "Plates"
+    },
+    "items": [
+      {
+        "name": {
+          "fr": "Thon Oeuf",
+          "ar": "تن وعظم",
+          "en": "Tuna & Egg"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, oeuf, frites, olives, thon",
+          "ar": "هريسة، سلطة مشوية، عظم، بطاطا مقلية، زيتون، تن",
+          "en": "Harissa, grilled salad, egg, fries, olives, tuna"
+        },
+        "prices": [
+          9
+        ]
+      },
+      {
+        "name": {
+          "fr": "Escalope",
+          "ar": "إسكالوب",
+          "en": "Escalope"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, oeuf, frites, olives, escalope",
+          "ar": "هريسة، سلطة مشوية، عظم، بطاطا مقلية، زيتون، إسكالوب",
+          "en": "Harissa, grilled salad, egg, fries, olives, escalope"
+        },
+        "prices": [
+          12
+        ]
+      },
+      {
+        "name": {
+          "fr": "Chawarma",
+          "ar": "شاورما",
+          "en": "Shawarma"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, oeuf, frites, olives, chawarma",
+          "ar": "هريسة، سلطة مشوية، عظم، بطاطا مقلية، زيتون، شاورما",
+          "en": "Harissa, grilled salad, egg, fries, olives, shawarma"
+        },
+        "prices": [
+          12
+        ]
+      },
+      {
+        "name": {
+          "fr": "Merguez",
+          "ar": "مرقاز",
+          "en": "Merguez"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, oeuf, frites, olives, merguez",
+          "ar": "هريسة، سلطة مشوية، عظم، بطاطا مقلية، زيتون، مرقاز",
+          "en": "Harissa, grilled salad, egg, fries, olives, merguez"
+        },
+        "prices": [
+          12
+        ]
+      },
+      {
+        "name": {
+          "fr": "Mixte",
+          "ar": "طبق مشكّل",
+          "en": "Mixed Plate"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, oeuf, frites, olives, escalope, chawarma, merguez",
+          "ar": "هريسة، سلطة مشوية، عظم، بطاطا مقلية، زيتون، إسكالوب، شاورما، مرقاز",
+          "en": "Harissa, grilled salad, egg, fries, olives, escalope, shawarma, merguez"
+        },
+        "prices": [
+          12
+        ]
+      },
+      {
+        "name": {
+          "fr": "Escalope Pané",
+          "ar": "إسكالوب بانيه",
+          "en": "Breaded Escalope"
+        },
+        "description": {
+          "fr": "Harissa, salade mechouia, oeuf, frites, olives, escalope pané",
+          "ar": "هريسة، سلطة مشوية، عظم، بطاطا مقلية، زيتون، إسكالوب بانيه",
+          "en": "Harissa, grilled salad, egg, fries, olives, breaded escalope"
+        },
+        "prices": [
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boissons",
+    "image": "boissons.jpg",
+    "title": {
+      "fr": "Boissons",
+      "ar": "مشروبات",
+      "en": "Drinks"
+    },
+    "items": [
+      {
+        "name": {
+          "fr": "Coca Standard",
+          "ar": "كوكاكولا عادية",
+          "en": "Regular Coca-Cola"
+        },
+        "prices": [
+          1.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Coca Canette",
+          "ar": "كوكاكولا علبة",
+          "en": "Coca-Cola Can"
+        },
+        "prices": [
+          2.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Coca 1L",
+          "ar": "كوكاكولا 1 لتر",
+          "en": "Coca-Cola 1 L"
+        },
+        "prices": [
+          3.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Oh jus 0.5L",
+          "ar": "عصير أو 0.5 لتر",
+          "en": "Oh Juice 0.5 L"
+        },
+        "prices": [
+          2.5
+        ]
+      },
+      {
+        "name": {
+          "fr": "Eau 0.5L",
+          "ar": "ماء 0.5 لتر",
+          "en": "Water 0.5 L"
+        },
+        "prices": [
+          1
+        ]
+      },
+      {
+        "name": {
+          "fr": "Eau 1.5L",
+          "ar": "ماء 1.5 لتر",
+          "en": "Water 1.5 L"
+        },
+        "prices": [
+          2
+        ]
+      }
+    ]
+  }
+]
